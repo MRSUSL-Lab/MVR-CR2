@@ -92,12 +92,6 @@ python zeroshot.py --config newyork_sat \
 bash eval_best_pth.sh
 ```
 
-Reported Overall R@1 on the mixed test split:
-
-| Split | NewYork | Brisbane | Tokyo |
-|:---|---:|---:|---:|
-| OSM | 59.17 | 47.33 | 37.00 |
-| Satellite | 51.33 | 45.83 | 36.92 |
 
 ## Code layout
 
