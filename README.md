@@ -6,7 +6,7 @@ Cross-View Geo-localization
 
 <p align="center">
   <b>Jiacheng Lin, Bingqi Hu, Wei Yang, Guanci Yang, Ji Xu, Puhong Duan, Renwei Dian</b>
-</p>s
+</p>
 
 <p align="center">
   <a href="https://doi.org/10.1109/tcsvt.2026.3758433">
