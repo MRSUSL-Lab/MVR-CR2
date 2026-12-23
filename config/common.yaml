@@ -1,0 +1,41 @@
+seed: 42
+
+data:
+  root: /home/hbq/data1/CVG
+  reference: "{root}/mnt/hwfile/opendatalab/air/linhonglin/CVG-text/reference"
+  annotation: "{root}/annotation"
+  image_suffix:
+    sat: satellite
+    osm: OSM
+  splits:
+    train: train.json
+    test: test.json
+
+modes:
+  baseline:
+    mcr2: false
+    use_slots: false
+    slot_in_fused_score: false
+  slots:
+    mcr2: false
+    use_slots: true
+    slot_in_fused_score: false
+  mcr2:
+    mcr2: true
+    use_slots: false
+    slot_in_fused_score: false
+  both:
+    mcr2: true
+    use_slots: true
+    slot_in_fused_score: true
+
+output:
+  checkpoint: checkpoints
+  result: results
+  log: logs
+
+model:
+  name: CLIP-L/14@336
+  expand_text: true
+  max_text_len: 300
+  eval_branches: all

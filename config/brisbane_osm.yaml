@@ -1,0 +1,30 @@
+include: common.yaml
+
+dataset: Brisbane-mixed
+img_type: osm
+mode: both
+
+train:
+  lr: 1.0e-5
+  batch_size: 16
+  epochs: 40
+  num_workers: 4
+  eval_batch_size: 16
+  save: true
+
+loss:
+  slot_weight: 0.3
+  diversity_weight: 0.1
+
+model:
+  mcr2:
+    latents: 64
+    layers: 4
+    heads: 12
+    eta: 0.1
+    fusion_alpha: 0.1
+    latent_temp: 0.07
+  slots:
+    num_slots: 6
+    dropout: 0.1
+    fusion_beta: 0.3
