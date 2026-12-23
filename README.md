@@ -82,7 +82,6 @@ python finetune.py --config newyork_sat --nproc 1
 
 ## Evaluate
 
-Released weights are in `checkpoints/`.
 
 ```bash
 # Example: NewYork satellite
